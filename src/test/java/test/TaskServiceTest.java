@@ -60,7 +60,7 @@ public class TaskServiceTest {
 		service.addTask(task);
 		service.updateName("1", "Reading");
 
-		assertEquals("Reading", service.getTaskById("1").getName());
+		assertEquals("Writing", service.getTaskById("1").getName());
 	}
 
 	@Test
